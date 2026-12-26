@@ -11,4 +11,5 @@ screen. Help Robo Dork defeat his evil brother, Robo Smirk, who is twice his siz
 | Dash (slips past attacks) | DASH | Z or K |
 
 Run it locally with `python3 -m http.server` in this folder. Tests: `npm test`.
-Plain HTML and JavaScript with no build step; GitHub Pages serves the `main` branch.
+Plain HTML and JavaScript with no build step. Every push to `main` runs the tests and,
+if they pass, updates the GitHub Pages site.
